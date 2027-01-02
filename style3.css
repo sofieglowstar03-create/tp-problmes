@@ -1,0 +1,8 @@
+ .conteneur { display: flex; gap: 8px; max-width: 280px; }
+  .wrap { display: flex; flex-wrap: wrap; }
+  .reverse { display: flex; flex-wrap: wrap-reverse; }
+  .item1 { flex: 0 0 90px; height: 50px; background: #2563eb; }
+  .item2 { flex: 0 0 90px; height: 50px; background: #cc2f2f; }
+  .item3 { flex: 0 0 90px; height: 50px; background: #35eb25;  }
+  .item4 { flex: 0 0 90px; height: 50px; background: #db25eb;  }
+  .item5 { flex: 0 0 90px; height: 50px; background: #25c7eb; }
